@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Satvik Tiwari 👋
+# Hi, I'm Satvik Tiwari 
 
 **Software Engineer @ JPMorgan Chase** • Backend • Distributed Systems • AWS • AI/ML
 
@@ -18,13 +18,13 @@ I build scalable backend systems and event-driven data platforms on AWS. Outside
 
 ---
 
-## 👨‍💻 About Me
+## About Me
 
-- 💼 Software Engineer at **JPMorgan Chase**
-- ☁️ Building large-scale **event-driven backend systems** on AWS
-- 📚 Pursuing an **MS in Artificial Intelligence & Machine Learning**
-- 🧠 Learning ML fundamentals by implementing algorithms from scratch
-- 🚀 Interested in Distributed Systems, Cloud Architecture, AI, and MLOps
+- Software Engineer at **JPMorgan Chase**
+- Building large-scale **event-driven backend systems** on AWS
+- Pursuing an **MS in Artificial Intelligence & Machine Learning**
+- Learning ML fundamentals by implementing algorithms from scratch
+- Interested in Distributed Systems, Cloud Architecture, AI, and MLOps
 
 ---
 
@@ -62,7 +62,7 @@ I build scalable backend systems and event-driven data platforms on AWS. Outside
 
 ---
 
-## 🚀 What I Work On
+## What I Work On
 
 - Event-driven backend architectures
 - Distributed systems on AWS
@@ -73,7 +73,7 @@ I build scalable backend systems and event-driven data platforms on AWS. Outside
 
 ---
 
-## 🌱 Currently Learning
+## Currently Learning
 
 - Machine Learning from Scratch
 - Retrieval-Augmented Generation (RAG)
@@ -86,25 +86,25 @@ I build scalable backend systems and event-driven data platforms on AWS. Outside
 
 ## 📌 Featured Projects
 
-### 🔹 ML From Scratch
+### ML From Scratch
 Implementing classical machine learning algorithms from scratch to understand the mathematics behind modern AI.
 
-### 🔹 AI Developer Tools
+### AI Developer Tools
 Building small AI-powered tools for release engineering, observability, and developer productivity.
 
-### 🔹 Backend Infrastructure
+### Backend Infrastructure
 Scalable backend services, event-driven workflows, and cloud-native applications built with Java, Spring Boot, and AWS.
 
 ---
 
-## 🏆 Certifications
+## Certifications
 
 - AWS Certified Solutions Architect – Associate
 - HashiCorp Terraform Associate
 
 ---
 
-## 📈 GitHub Stats
+## GitHub Stats
 
 <p align="center">
 <img src="https://streak-stats.demolab.com?user=satviktiwari&theme=github-dark&hide_border=true" />
@@ -112,7 +112,7 @@ Scalable backend services, event-driven workflows, and cloud-native applications
 
 ---
 
-## 💡 Interests
+## Interests
 
 `Distributed Systems` • `Backend Engineering` • `AWS` • `Machine Learning` • `LLMs` • `MLOps` • `System Design`
 
