@@ -28,7 +28,7 @@ I build scalable backend systems and event-driven data platforms on AWS. Outside
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 ### Languages
 
@@ -84,7 +84,7 @@ I build scalable backend systems and event-driven data platforms on AWS. Outside
 
 ---
 
-## 📌 Featured Projects
+## Featured Projects
 
 ### ML From Scratch
 Implementing classical machine learning algorithms from scratch to understand the mathematics behind modern AI.
